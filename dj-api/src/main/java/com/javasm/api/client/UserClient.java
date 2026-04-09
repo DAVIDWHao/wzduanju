@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 
 @FeignClient(value = "dj-user-service",path = "/user")
-public interface UserCllient {
+public interface UserClient {
     @GetMapping("/getAdminUser")
     AdminUserDTO getAdminUser(@RequestParam String userName);
     @GetMapping("/getWebUser")

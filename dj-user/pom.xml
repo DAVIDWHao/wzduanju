@@ -6,7 +6,7 @@
         <artifactId>wzduanju</artifactId>
         <version>1.0-SNAPSHOT</version>
     </parent>
-
+    <groupId>com.javasm.user</groupId>
     <artifactId>dj-user</artifactId>
     <packaging>jar</packaging>
 

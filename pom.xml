@@ -13,6 +13,8 @@
     <module>dj-common</module>
     <module>dj-user</module>
     <module>dj-api</module>
+    <module>dj-auth</module>
+    <module>dj-gateway</module>
   </modules>
 
   <properties>

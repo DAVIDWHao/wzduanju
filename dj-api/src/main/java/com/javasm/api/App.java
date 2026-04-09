@@ -1,4 +1,4 @@
-package com.javasm;
+package com.javasm.api;
 
 /**
  * Hello world!
